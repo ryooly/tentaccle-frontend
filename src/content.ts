@@ -229,7 +229,7 @@ export const explorerChains: ExplorerChain[] = [
   {
     name: "Bitcoin",
     iconSrc: "/Bitcoin-logo-tile.svg",
-    gas: "2.45 USDT",
+    gas: "-",
     address: "bc1qar0srrr7xfkvy5l643lydnw9re59gtzzwf5mdq",
     stats: emptyChainStats,
     tokenSymbol: "BTC",
@@ -240,7 +240,7 @@ export const explorerChains: ExplorerChain[] = [
   {
     name: "Ethereum",
     iconSrc: "/Ethereum-logo-tile.svg",
-    gas: "3.12 USDT",
+    gas: "-",
     address: "0x742d35Cc6634C0532925a3b844Bc454e4438f44e",
     stats: emptyChainStats,
     tokenSymbol: "ETH",
@@ -251,7 +251,7 @@ export const explorerChains: ExplorerChain[] = [
   {
     name: "Solana",
     iconSrc: "/Solana-logo-tile.svg",
-    gas: "0.002 USDT",
+    gas: "-",
     address: "DUngTtbU3nUTmuLQhMFP3wPkTXJdKvSGnBnddMMye7U1",
     stats: emptyChainStats,
     tokenSymbol: "SOL",
@@ -262,7 +262,7 @@ export const explorerChains: ExplorerChain[] = [
   {
     name: "BNB Chain",
     iconSrc: "/BNB-Chain-logo-tile.svg",
-    gas: "0.30 USDT",
+    gas: "-",
     address: "0x8b3F09f4c1F0b3dE2a17C9bA6dE5f0C1B2a3D4e5",
     stats: emptyChainStats,
     tokenSymbol: "BNB",
@@ -273,7 +273,7 @@ export const explorerChains: ExplorerChain[] = [
   {
     name: "Avalanche",
     iconSrc: "/Avalanche-logo-tile.svg",
-    gas: "0.05 USDT",
+    gas: "-",
     address: "X-avalanche1qzsfq4q0pq9s7rfxyvmtw2j9p4c2gmn8k3v7hs",
     stats: emptyChainStats,
     tokenSymbol: "AVAX",
@@ -284,7 +284,7 @@ export const explorerChains: ExplorerChain[] = [
   {
     name: "Polygon",
     iconSrc: "/Polygon-logo-tile.svg",
-    gas: "0.01 USDT",
+    gas: "-",
     address: "0x4a1c3E5F2b8D7e6A9c0B1d2E3f4A5b6C7d8E9f0A",
     stats: emptyChainStats,
     tokenSymbol: "POL",
@@ -295,7 +295,7 @@ export const explorerChains: ExplorerChain[] = [
   {
     name: "Chainlink",
     iconSrc: "/Chainlink-logo-tile.svg",
-    gas: "0.05 USDT",
+    gas: "-",
     address: "0x514910771AF9Ca656af840dff83E864EcF986CA1",
     stats: emptyChainStats,
     tokenSymbol: "LINK",
@@ -306,7 +306,7 @@ export const explorerChains: ExplorerChain[] = [
   {
     name: "Polkadot",
     iconSrc: "/Polkadot-logo-tile.svg",
-    gas: "0.10 USDT",
+    gas: "-",
     address: "1670n3YbhPRKLLJlwrYwjhQshxJ21hyYBe7Sj98gDZAsAiXG",
     stats: emptyChainStats,
     tokenSymbol: "DOT",
